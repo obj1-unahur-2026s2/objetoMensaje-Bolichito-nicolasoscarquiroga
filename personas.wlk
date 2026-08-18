@@ -1,12 +1,14 @@
-object rosa(){
-    method leGusta(algo) = algo.peso() <= 2000
+object rosa{
+    method leGusta(cosa) = cosa.peso() <= 2000
 }
-object estefania(){
-
+object estefania{
+    method leGusta(cosa) = cosa.esDeColorFuerte()
 }
-object luisa(){
-
+object luisa{
+    method leGusta(cosa) = cosa.esBrillante()
 }
-object juan(){
-
+object juan{
+    method leGusta(cosa) {
+        return (!cosa.esBrillante() or (cosa.peso() < 1800 && cosa.peso() > 1200))
+    }
 }
